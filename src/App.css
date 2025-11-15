@@ -1,0 +1,10 @@
+.App{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back{
+    background-image: linear-gradient(to top,rgb(109, 162, 212),rgb(11, 39, 58));
+}

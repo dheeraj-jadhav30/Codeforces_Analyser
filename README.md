@@ -17,7 +17,7 @@ A responsive web application that fetches, processes, and visually represents a 
 ## ⚙️ Installation & Setup
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/SanketNatekar/Codeforces-Analyzer.git
+   git clone https://github.com/dheeraj-jadhav30/Codeforces-Analyzer.git
    cd codeforces-visualizer
 Install dependencies
 
